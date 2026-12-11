@@ -1,0 +1,7 @@
+sku,name,category,stock,price
+PRD-001,Laptop Pro 15,Elektronika,25,4599.99
+PRD-002,Mysz Bezprzewodowa,Akcesoria,150,89.50
+PRD-003,Monitor 27 4K,Elektronika,40,1499.00
+PRD-004,Klawiatura Mechaniczna,Akcesoria,80,320.00
+PRD-005,Stacja Dokujaca USB-C,Akcesoria,60,249.99
+PRD-ERR,Uszkodzony Rekord,Test,-10,brak_ceny
